@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <meta name="description" content="REIICELL Assistência Técnica em Cachoeira do Sul. Troca de tela, bateria, conector, manutenção e suporte com contas Google, Mi, iCloud e PayJoy. Peça seu orçamento pelo WhatsApp.">
+  <title>REIICELL Assistência Técnica | Seu celular em boas mãos</title>
+  <style>
+    :root{--bg:#080c14;--panel:#101827;--panel2:#131f31;--text:#f5f7fb;--muted:#a9b5c7;--red:#ef3348;--blue:#2878ff;--line:rgba(255,255,255,.1);--green:#25d366}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topline{height:4px;background:linear-gradient(90deg,var(--red),#8b35d6,var(--blue))}
+    header{position:sticky;top:0;z-index:20;background:rgba(8,12,20,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.08em}.brand-mark{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,var(--red),#a71935);box-shadow:0 8px 25px #ef334833;font-size:20px}
+    .brand small{display:block;font-size:10px;letter-spacing:.22em;color:var(--muted);font-weight:700;margin-top:-4px}
+    nav{display:flex;gap:28px;color:#c6cfdd;font-size:14px}nav a:hover{color:white}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:12px;padding:13px 19px;font-weight:800;background:linear-gradient(110deg,var(--red),#c92350);color:white;box-shadow:0 10px 28px #ef33482e;transition:.2s;cursor:pointer}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn-outline{background:transparent;border:1px solid #ffffff30;box-shadow:none}
+    .hero{position:relative;overflow:hidden;padding:88px 0 76px;background:radial-gradient(ellipse at 78% 25%,#173d743b,transparent 42%),radial-gradient(ellipse at 10% 70%,#a7193528,transparent 38%)}
+    .hero:after{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(to bottom,black,transparent)}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:56px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:#ff8996;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:#36d98b;box-shadow:0 0 0 5px #36d98b20}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.04;letter-spacing:-.055em;margin:20px 0}.gradient{background:linear-gradient(95deg,#fff 12%,#ff7181 55%,#6eaaff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{max-width:570px;color:var(--muted);font-size:18px;margin:0 0 28px}.actions{display:flex;flex-wrap:wrap;gap:12px}.trustline{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;color:#c0cada;font-size:13px}.trustline span{display:flex;gap:7px;align-items:center}
+    .device-scene{min-height:390px;position:relative;display:grid;place-items:center}.glow{position:absolute;width:310px;height:310px;border-radius:50%;background:linear-gradient(135deg,#ef334855,#2878ff55);filter:blur(45px)}
+    .phone{position:relative;width:210px;height:365px;border:7px solid #313b4d;border-radius:35px;background:linear-gradient(145deg,#18283e,#080d16);box-shadow:25px 35px 70px #0009,inset 0 0 0 2px #ffffff1a;transform:rotate(9deg)}
+    .phone:before{content:"";position:absolute;top:9px;left:50%;transform:translateX(-50%);width:72px;height:15px;border-radius:20px;background:#05080e}
+    .screen{position:absolute;inset:25px 9px 10px;border-radius:22px;background:radial-gradient(circle at 60% 25%,#e6334c 0,transparent 35%),linear-gradient(150deg,#142f57,#090e1a 70%);display:flex;align-items:center;justify-content:center;flex-direction:column;overflow:hidden}
+    .screen-logo{font-size:26px;font-weight:950;letter-spacing:.1em}.screen-sub{font-size:8px;letter-spacing:.25em;color:#d4deef}.screen-icon{font-size:55px;margin-bottom:10px;filter:drop-shadow(0 8px 20px #e6334c88)}
+    .float-card{position:absolute;padding:14px 17px;background:#111c2cdd;border:1px solid #ffffff20;border-radius:14px;box-shadow:0 15px 35px #0006;backdrop-filter:blur(10px);font-size:13px}.float-card b{display:block;font-size:14px}.fc1{top:38px;right:0}.fc2{bottom:40px;left:0}
+    section{padding:82px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.kicker{color:#ff7181;font-size:12px;font-weight:900;letter-spacing:.18em;text-transform:uppercase}.section-head h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.04em;line-height:1.1;margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{padding:25px;background:linear-gradient(145deg,#131f30,#0d1421);border:1px solid var(--line);border-radius:18px;transition:.22s}.service:hover{transform:translateY(-5px);border-color:#ef334866;box-shadow:0 18px 35px #0004}
+    .service-icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#ef33481c;color:#ff7181;font-size:23px;margin-bottom:17px}.service h3{margin:0 0 7px;font-size:18px}.service p{margin:0;color:var(--muted);font-size:14px}
+    .brands{padding:25px 0;background:#0d1420;border-block:1px solid var(--line)}.brand-list{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#aebbd0;font-weight:850;letter-spacing:.06em}
+    .how-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.how-copy h2{font-size:42px;line-height:1.1;letter-spacing:-.04em;margin:12px 0}.how-copy p{color:var(--muted)}.steps{display:grid;gap:14px}.step{display:flex;gap:16px;padding:20px;border:1px solid var(--line);border-radius:16px;background:#101827}.num{flex:0 0 38px;height:38px;border-radius:12px;background:#ef334820;color:#ff8190;display:grid;place-items:center;font-weight:900}.step h3{margin:0 0 3px;font-size:16px}.step p{margin:0;color:var(--muted);font-size:14px}
+    .why{background:linear-gradient(180deg,#0d1420,#090e17);border-block:1px solid var(--line)}.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.benefit{text-align:center;padding:27px 20px}.benefit .service-icon{margin:0 auto 14px}.benefit p{color:var(--muted);font-size:14px;margin-bottom:0}
+    .quote{background:radial-gradient(ellipse at 50% 0,#1b3e702e,transparent 60%)}.quote-box{max-width:790px;margin:auto;padding:35px;background:linear-gradient(145deg,#142238,#0e1725);border:1px solid #ffffff19;border-radius:24px;box-shadow:0 25px 60px #0005}.quote-box h2{font-size:32px;line-height:1.1;margin:0 0 8px}.quote-box>p{color:var(--muted);margin:0 0 25px}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}label{font-size:13px;color:#d5deeb;font-weight:700}input,select,textarea{width:100%;padding:14px 15px;border-radius:11px;border:1px solid #ffffff20;background:#080f1b;color:white;font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:#528fff}textarea{min-height:100px;resize:vertical}select option{background:#101827}.form-submit{grid-column:1/-1;width:100%;margin-top:5px}
+    .contact-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}.contact-card{padding:23px;border-radius:17px;background:#101827;border:1px solid var(--line)}.contact-card strong{display:block;margin-bottom:5px}.contact-card span{color:var(--muted);font-size:14px}
+    footer{padding:32px 0;border-top:1px solid var(--line);color:#8f9db2;font-size:13px}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer-brand{color:white;font-weight:900;letter-spacing:.1em}
+    .whats{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--green);color:#052d16;display:grid;place-items:center;font-size:28px;box-shadow:0 10px 30px #25d36655;transition:.2s}.whats:hover{transform:scale(1.08)}
+    @media(max-width:850px){nav{display:none}.hero{padding:65px 0}.hero-grid,.how-grid{grid-template-columns:1fr}.device-scene{min-height:360px}.services{grid-template-columns:repeat(2,1fr)}.how-grid{gap:30px}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.nav{height:66px}.nav>.btn{padding:10px 12px;font-size:12px}.brand{font-size:14px}.brand-mark{width:38px;height:38px}.hero-grid{gap:12px}.hero p{font-size:16px}.device-scene{min-height:330px}.phone{transform:scale(.86) rotate(9deg)}.fc1{right:0;top:18px}.fc2{left:0;bottom:15px}.services,.benefits,.contact-row{grid-template-columns:1fr}section{padding:64px 0}.brand-list{justify-content:center;gap:22px}.quote-box{padding:23px 17px}form{grid-template-columns:1fr}.field.full,.form-submit{grid-column:auto}.quote-box h2{font-size:27px}.how-copy h2{font-size:35px}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio"><span class="brand-mark">R</span><span>REIICELL<small>ASSISTÊNCIA TÉCNICA</small></span></a>
+      <nav><a href="#servicos">Serviços</a><a href="#sobre">Por que escolher</a><a href="#orcamento">Orçamento</a><a href="#contato">Contato</a></nav>
+      <a class="btn" href="https://wa.me/5551997690875?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20REIICELL." target="_blank" rel="noopener">Falar no WhatsApp ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> Cachoeira do Sul • RS</div>
+          <h1>Seu celular em boas mãos.<br><span class="gradient">Do conserto ao desbloqueio.</span></h1>
+          <p>Seu aparelho merece cuidado de verdade. A REIICELL oferece manutenção, troca de peças e suporte técnico para iPhone e Android, com atendimento direto e orçamento pelo WhatsApp.</p>
+          <div class="actions"><a class="btn" href="#orcamento">Solicitar orçamento →</a><a class="btn btn-outline" href="#servicos">Conhecer serviços</a></div>
+          <div class="trustline"><span>✓ Orçamento antes do serviço</span><span>✓ Atendimento direto</span><span>✓ Várias marcas</span></div>
+        </div>
+        <div class="device-scene" aria-label="Ilustração de smartphone">
+          <div class="glow"></div><div class="phone"><div class="screen"><div class="screen-icon">✦</div><div class="screen-logo">REIICELL</div><div class="screen-sub">ASSISTÊNCIA TÉCNICA</div></div></div>
+          <div class="float-card fc1">🛠️ <b>Manutenção</b><span>Reparo e componentes</span></div>
+          <div class="float-card fc2">📱 <b>iPhone & Android</b><span>Seu aparelho, nossa missão</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="brands"><div class="wrap brand-list"><span>SAMSUNG</span><span>iPhone</span><span>XIAOMI</span><span>MOTOROLA</span><span>LG</span><span>+ OUTRAS</span></div></div>
+
+    <section id="servicos">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Soluções completas</div><h2>O que podemos fazer pelo seu celular?</h2><p>Do problema mais simples à manutenção especializada. Conte o que aconteceu e vamos orientar você.</p></div>
+        <div class="services">
+          <article class="service"><div class="service-icon">▣</div><h3>Troca de tela</h3><p>Tela quebrada, trincada, sem imagem ou com falhas no toque.</p></article>
+          <article class="service"><div class="service-icon">◉</div><h3>Troca de bateria</h3><p>Bateria com pouca duração, estufada ou que não segura carga.</p></article>
+          <article class="service"><div class="service-icon">ϟ</div><h3>Conector de carga</h3><p>Problemas para carregar, mau contato ou entrada danificada.</p></article>
+          <article class="service"><div class="service-icon">⌁</div><h3>Desbloqueios e contas</h3><p>Suporte para conta Google, Mi, iCloud e PayJoy, conforme o aparelho e a situação.</p></article>
+          <article class="service"><div class="service-icon">⚙</div><h3>Manutenção e componentes</h3><p>Diagnóstico e reparo de peças e componentes do aparelho.</p></article>
+          <article class="service"><div class="service-icon">↻</div><h3>Sistema e atualizações</h3><p>Atualização, recuperação de sistema e solução de falhas de software.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="sobre">
+      <div class="wrap how-grid">
+        <div class="how-copy"><div class="kicker">Simples e transparente</div><h2>Resolver seu problema não precisa ser complicado.</h2><p>Na REIICELL, você conversa diretamente com a assistência, explica o defeito e recebe orientação para o próximo passo.</p><a class="btn" href="#orcamento">Quero meu orçamento</a></div>
+        <div class="steps">
+          <div class="step"><div class="num">01</div><div><h3>Conte o que aconteceu</h3><p>Informe a marca, o modelo e o defeito do aparelho.</p></div></div>
+          <div class="step"><div class="num">02</div><div><h3>Receba uma avaliação</h3><p>Conversamos sobre o serviço e o valor antes de iniciar.</p></div></div>
+          <div class="step"><div class="num">03</div><div><h3>Combine o reparo</h3><p>Com tudo aprovado, alinhamos o atendimento e o prazo.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="wrap"><div class="section-head"><div class="kicker">Nosso compromisso</div><h2>Atendimento com clareza do início ao fim.</h2><p>Você merece saber o que será feito no seu aparelho e quanto vai custar.</p></div>
+        <div class="benefits">
+          <div class="benefit"><div class="service-icon">✓</div><h3>Transparência</h3><p>Orçamento combinado antes de realizar o serviço.</p></div>
+          <div class="benefit"><div class="service-icon">⚡</div><h3>Agilidade</h3><p>Atendimento objetivo para você não perder tempo.</p></div>
+          <div class="benefit"><div class="service-icon">♡</div><h3>Cuidado técnico</h3><p>Atenção ao seu aparelho em cada etapa do atendimento.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote" id="orcamento">
+      <div class="wrap">
+        <div class="quote-box">
+          <div class="kicker">Vamos resolver?</div><h2>Peça seu orçamento agora.</h2><p>Preencha os dados abaixo. Vamos preparar uma mensagem para você enviar pelo WhatsApp.</p>
+          <form id="quoteForm">
+            <div class="field"><label for="nome">Seu nome</label><input id="nome" name="nome" placeholder="Como podemos chamar você?" required></div>
+            <div class="field"><label for="telefone">Seu telefone (opcional)</label><input id="telefone" name="telefone" placeholder="(51) 99999-9999"></div>
+            <div class="field"><label for="servico">Qual serviço precisa?</label><select id="servico" name="servico" required><option value="">Selecione um serviço</option><option>Troca de tela</option><option>Troca de bateria</option><option>Conector de carga</option><option>Conta Google / Mi / iCloud / PayJoy</option><option>Manutenção / troca de componentes</option><option>Atualização / recuperação de sistema</option><option>Outro serviço</option></select></div>
+            <div class="field"><label for="modelo">Marca e modelo</label><input id="modelo" name="modelo" placeholder="Ex.: Samsung A15, iPhone 11..." required></div>
+            <div class="field full"><label for="problema">Conte um pouco sobre o problema</label><textarea id="problema" name="problema" placeholder="Descreva o que aconteceu com seu aparelho..."></textarea></div>
+            <button class="btn form-submit" type="submit">Enviar pedido pelo WhatsApp ↗</button>
+          </form>
+        </div>
+        <div class="contact-row" id="contato">
+          <div class="contact-card"><strong>📍 Onde atendemos</strong><span>Cachoeira do Sul – Rio Grande do Sul</span></div>
+          <div class="contact-card"><strong>💬 Atendimento</strong><span>WhatsApp: (51) 99769-0875</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><div><div class="footer-brand">REIICELL ASSISTÊNCIA TÉCNICA</div><span>Seu celular, nosso compromisso.</span></div><span>© <span id="year"></span> REIICELL. Todos os direitos reservados.</span></div></footer>
+  <a class="whats" href="https://wa.me/5551997690875?text=Ol%C3%A1%21%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Abrir conversa no WhatsApp">☏</a>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('quoteForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const v = id => document.getElementById(id).value.trim();
+      const msg = `Olá! Vim pelo site da REIICELL e gostaria de um orçamento.%0A%0A*Nome:* ${encodeURIComponent(v('nome'))}%0A*Telefone:* ${encodeURIComponent(v('telefone') || 'Não informado')}%0A*Serviço:* ${encodeURIComponent(v('servico'))}%0A*Modelo:* ${encodeURIComponent(v('modelo'))}%0A*Problema:* ${encodeURIComponent(v('problema') || 'Não informado')}`;
+      window.open('https://wa.me/5551997690875?text=' + msg, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
